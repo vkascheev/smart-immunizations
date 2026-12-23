@@ -2436,6 +2436,9 @@ AND
 * #"The client's age is less than 24 months-42" "The client's age is less than 24 months" "Today's date − \"Date of birth\" < 24 months"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.3 doses Inputs"
+* #"The client's age is less than 9 months-41" "The client's age is less than 9 months" "Today's date − \"Date of birth\" < 9 months"
+  * ^property[+].code = #table
+  * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.2 doses with booster dose Inputs"
 * #"The client's age is less than 6 weeks-40" "The client's age is less than 6 weeks" "Today's date − \"Date of birth\" < 6 weeks"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.2 doses with booster dose Inputs"
@@ -2463,6 +2466,9 @@ AND
   * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.2 doses with booster dose Inputs"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.3 doses Inputs"
+* #"The client's age is more than or equal to 9 months-41" "The client's age is more than or equal to 9 months" "Today's date − \"Date of birth\" ≥ 9 months"
+  * ^property[+].code = #table
+  * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.2 doses with booster dose Inputs"
 * #"The first pneumococcal dose was administered after 12 months post birth-131" "The first pneumococcal dose was administered after 12 months post birth" "\"Date and time of vaccination\" (where \"Vaccine type\" = \"Pneumococcal vaccines\" AND \"Dose number\" = 1) − \"Date of birth\" ≥ 12 months"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Pneumococcal.2 doses with booster dose Inputs"
