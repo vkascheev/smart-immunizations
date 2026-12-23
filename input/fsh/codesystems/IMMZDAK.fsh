@@ -2702,7 +2702,13 @@ AND
 * #"The latest malaria dose was administered less than 4 weeks ago-99" "The latest malaria dose was administered less than 4 weeks ago" "Today's date − \"Date and time of vaccination\" (where \"Vaccine type\" = \"Malaria vaccines\") < 4 weeks"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Malaria Inputs"
+* #"The latest malaria dose was administered less than 6 months ago-100" "The latest malaria dose was administered less than 6 months ago" "Today's date − \"Date and time of vaccination\" (where \"Vaccine type\" = \"Malaria vaccines\") < 6 months"
+  * ^property[+].code = #table
+  * ^property[=].valueString = "IMMZ.D2.DT.Malaria Inputs"
 * #"The latest malaria dose was administered more than 4 weeks ago-106" "The latest malaria dose was administered more than 4 weeks ago" "Today's date − latest \"Date and time of vaccination\" (where \"Vaccine type\" = \"Malaria vaccines\") ≥ 4 weeks"
+  * ^property[+].code = #table
+  * ^property[=].valueString = "IMMZ.D2.DT.Malaria Inputs"
+* #"The latest malaria dose was administered more than 6 months ago-107" "The latest malaria dose was administered more than 6 months ago" "Today's date − latest \"Date and time of vaccination\" (where \"Vaccine type\" = \"Malaria vaccines\") ≥ 6 months"
   * ^property[+].code = #table
   * ^property[=].valueString = "IMMZ.D2.DT.Malaria Inputs"
 * #"The latest meningococcal dose was administered less than 1 year ago-111" "The latest meningococcal dose was administered less than 1 year ago" "Today's date − latest \"Date and time of vaccination\" (where \"Vaccine type\" = \"Meningococcal vaccines\") < 1 year"
